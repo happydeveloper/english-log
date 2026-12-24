@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>자기소개 말하기 연습</title>
+<meta name="claude:search" content="영어 자기소개 문단 하나로 말하기를 연습하는 페이지. 듣고 따라 말하기, 빈칸 채워 말하기, 한국어 보고 영어로 말하기, 질문에 답하기, 바꿔 말하기, 문단 전체 말하기 여섯 단계로 되어 있다. 말하거나 타이핑하면 정답과 단어별로 비교해 맞은 단어와 빠진 단어를 보여 준다. 파란 머리 띠와 흰 카드로 된 영어 스피킹 드릴, 섀도잉 연습장.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700&family=Noto+Sans+KR:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1226);--ink:light-dark(#141a33,#eef1ff);--soft:light-dark(#5a6180,#a8afcf);--band:#1f45e6;--card:light-dark(#f3f5ff,#161d3a);--line:light-dark(#d9def5,#2a3360);--hit:light-dark(#0f7a43,#5ee39a);--miss:#ff4d2e;--hitbg:light-dark(#e3f7ec,#123526);--missbg:light-dark(#ffe9e4,#3a1a14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+header{background:var(--band);color:#fff}
+h1{font:700 clamp(32px,5vw,48px)/1.05 Outfit,"Noto Sans KR",sans-serif;margin:0 0 6px}
+header p{margin:0;color:#dfe5ff}
+.para{margin-top:22px;background:#fff;color:#141a33;border-radius:14px;padding:20px 22px;font:500 clamp(18px,2.4vw,22px)/1.55 Outfit,sans-serif;position:relative}
+.para.blur .en{filter:blur(7px);user-select:none}
+.para .ko{display:block;font:400 15px/1.6 "Noto Sans KR",sans-serif;color:#5a6180;margin-top:10px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}
+.prog{flex:1 1 200px;height:12px;background:rgba(255,255,255,.25);border-radius:6px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+#progtxt{font:600 15px Outfit,sans-serif}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px max(5vw,16px);max-width:1100px;margin:0 auto}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:999px;background:var(--card);font-size:15px;white-space:nowrap}
+nav a.on{background:var(--band);color:#fff}
+section{border-bottom:1px solid var(--line)}
+h2{font:700 clamp(24px,3.4vw,32px)/1.15 Outfit,"Noto Sans KR",sans-serif;margin:0 0 4px}
+.lead{color:var(--soft);margin:0 0 18px;max-width:64ch}
+.items{display:grid;gap:14px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.item.ok{border-color:var(--hit)}
+.q{font:500 19px/1.45 Outfit,"Noto Sans KR",sans-serif;margin:0}
+.q .num{color:var(--soft);margin-right:8px}
+.q b{color:var(--band);letter-spacing:.02em}
+:root[data-theme=dark] .q b{color:#8ea6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .q b{color:#8ea6ff}}
+.hint{color:var(--soft);font-size:14px;margin:4px 0 0}
+textarea{width:100%;margin-top:12px;font:16px/1.5 Outfit,"Noto Sans KR",sans-serif;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical;min-height:52px}
+button{font:600 15px "Noto Sans KR",sans-serif;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.pri{background:var(--band);border-color:var(--band);color:#fff}
+button.mic.live{background:var(--miss);border-color:var(--miss);color:#fff}
+button:focus-visible,textarea:focus-visible,nav a:focus-visible{outline:3px solid var(--miss);outline-offset:2px}
+header button{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.4);color:#fff}
+.res{margin-top:12px;display:none}
+.res.show{display:block}
+.score{font:700 17px Outfit,sans-serif;margin-bottom:6px}
+.score.good{color:var(--hit)}.score.bad{color:var(--miss)}
+.words{font:500 17px/2 Outfit,sans-serif}
+.words span{padding:2px 5px;border-radius:5px;margin-right:2px}
+.words .h{background:var(--hitbg);color:var(--hit)}
+.words .m{background:var(--missbg);color:var(--miss);text-decoration:underline wavy}
+.extra{font-size:14px;color:var(--soft);margin-top:4px}
+.ans{margin-top:8px;padding:10px 12px;border-left:3px solid var(--band);background:var(--bg);border-radius:0 8px 8px 0;font:500 17px/1.5 Outfit,sans-serif;display:none}
+.ans.show{display:block}
+.ans small{display:block;font:400 14px "Noto Sans KR",sans-serif;color:var(--soft)}
+.timer{font:700 40px Outfit,sans-serif;color:var(--band)}
+:root[data-theme=dark] .timer{color:#8ea6ff}
+.note{font-size:14px;color:var(--soft)}
+#micnote{display:none}
+footer{color:var(--soft);font-size:14px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>자기소개 말하기 연습</h1>
+  <p>2026-12-24에 다듬은 문단 하나로 여섯 단계를 연습해요. 말하거나 타이핑하면 단어별로 비교해 줘요.</p>
+  <div class="para" id="para">
+    <span class="en">Hi, I'm Duru. I'm a software engineer with about twenty years of experience building all kinds of projects. I really enjoy programming and creating useful things. Outside of work, I have a lot of hobbies, and I love spending time with my three dogs.</span>
+    <span class="ko">안녕하세요, 저는 두루예요. 여러 종류의 프로젝트를 만들어 온 경력이 20년쯤 된 소프트웨어 엔지니어예요. 프로그래밍과 쓸모 있는 것을 만드는 일을 정말 좋아해요. 일 밖에서는 취미가 많고, 우리 개 세 마리와 시간을 보내는 걸 좋아해요.</span>
+  </div>
+  <div class="row">
+    <button id="hidepara" type="button">원문 가리기</button>
+    <button id="playpara" type="button" class="spk" hidden>문단 듣기</button>
+    <div class="prog" aria-hidden="true"><i id="progbar"></i></div>
+    <span id="progtxt">0 / 0 통과</span>
+  </div>
+  <p class="note" id="micnote" style="color:#dfe5ff;margin-top:10px">이 화면에서는 마이크를 쓸 수 없어요. 소리 내어 말한 뒤 같은 문장을 타이핑해서 확인하세요.</p>
+</div></header>
+<nav><div class="scroll" id="nav"></div></nav>
+<main id="main"></main>
+<footer class="band"><div class="wrap">
+  <p>정답과 80% 이상 같으면 통과로 표시돼요. 통과 기록은 이 브라우저에만 남아요. <button id="reset" type="button">기록 지우기</button></p>
+</div></footer>
+
+<script>
+{
+const S = {
+  s1:["Hi, I'm Duru.","안녕하세요, 저는 두루예요."],
+  s2:["I'm a software engineer with about twenty years of experience building all kinds of projects.","여러 종류의 프로젝트를 만들어 온 경력이 20년쯤 된 소프트웨어 엔지니어예요."],
+  s3:["I really enjoy programming and creating useful things.","프로그래밍과 쓸모 있는 것을 만드는 일을 정말 좋아해요."],
+  s4:["Outside of work, I have a lot of hobbies, and I love spending time with my three dogs.","일 밖에서는 취미가 많고, 우리 개 세 마리와 시간을 보내는 걸 좋아해요."]
+};
+const PARA = Object.values(S).map(s=>s[0]).join(' ');
+const initials = PARA.split(' ').map(w=>w.replace(/^([A-Za-z])[A-Za-z'-]*/,'$1')).join(' ');
+
+const SECTIONS = [
+  {id:"repeat", name:"1. 따라 말하기", lead:"문장을 듣고 그대로 따라 말해요. 리듬과 끊어 읽기까지 흉내 내 보세요.", items:
+    ["s1","s2","s3","s4"].map(k=>({q:S[k][0], hint:S[k][1], a:S[k][0], listen:true}))},
+  {id:"blank", name:"2. 빈칸 채워 말하기", lead:"빈칸을 채워 문장 전체를 말해요. 오늘 고친 부분이 빈칸이에요.", items:[
+    {q:"Hi, ____ Duru.", hint:"I am의 축약형", a:S.s1[0]},
+    {q:"I'm ____ software ____ with about ____ years of ____ building all kinds of projects.", hint:"관사 하나, 직업, 숫자 20, 경력", a:S.s2[0]},
+    {q:"I really enjoy ____ and ____ useful things.", hint:"enjoy 뒤에는 -ing", a:S.s3[0]},
+    {q:"____ of work, I have a lot of ____, and I love ____ time with my three dogs.", hint:"일 밖에서 / 취미들 / 시간을 보내다", a:S.s4[0]}
+  ]},
+  {id:"ko", name:"3. 한국어 보고 말하기", lead:"한국어만 보고 영어로 말해요. 막히면 원문을 보지 말고 힌트부터 보세요.", items:
+    ["s1","s2","s3","s4"].map((k,i)=>({q:S[k][1], hint:["이름 소개","a software engineer with ~ years of experience ~ing","enjoy + -ing, -ing","Outside of work, ~, and I love -ing ~"][i], a:S[k][0], ko:true}))},
+  {id:"qa", name:"4. 질문에 답하기", lead:"상대가 묻는다고 생각하고 문장으로 대답해요. 모범 답안은 하나의 예시예요.", items:[
+    {q:"What's your name?", hint:"이름을 말해요", a:"I'm Duru.", listen:true},
+    {q:"What do you do?", hint:"직업을 물어요. 관사 a를 잊지 마세요", a:"I'm a software engineer.", listen:true},
+    {q:"How much experience do you have?", hint:"with 없이 I have로 시작해 보세요", a:"I have about twenty years of experience.", listen:true},
+    {q:"What do you like about your work?", hint:"enjoy + -ing", a:"I really enjoy programming and creating useful things.", listen:true},
+    {q:"What do you do outside of work?", hint:"취미와 개 이야기", a:"I have a lot of hobbies, and I love spending time with my three dogs.", listen:true},
+    {q:"Do you have any pets?", hint:"Yes로 시작해요", a:"Yes, I have three dogs.", listen:true}
+  ]},
+  {id:"swap", name:"5. 바꿔 말하기", lead:"같은 틀에 다른 내용을 넣어요. 틀을 내 것으로 만드는 단계예요.", items:[
+    {q:"저는 경력이 10년쯤 된 소프트웨어 엔지니어예요.", hint:"twenty 자리에 ten", a:"I'm a software engineer with about ten years of experience.", ko:true},
+    {q:"저는 엔지니어예요.", hint:"모음 소리 앞의 관사는 an", a:"I'm an engineer.", ko:true},
+    {q:"요리하기와 여행하기를 정말 좋아해요.", hint:"enjoy + cooking, traveling", a:"I really enjoy cooking and traveling.", ko:true},
+    {q:"가족과 시간을 보내는 걸 좋아해요.", hint:"love spending time with ~", a:"I love spending time with my family.", ko:true},
+    {q:"일 밖에서는 책을 많이 읽어요.", hint:"Outside of work, I ~", a:"Outside of work, I read a lot of books.", ko:true}
+  ]},
+  {id:"full", name:"6. 문단 전체 말하기", lead:"위의 원문을 가리고 문단 전체를 한 번에 말해요. 40초 안에 끝내는 게 목표예요.", items:[
+    {q:"자기소개 문단 전체를 말해 보세요.", hint:"첫 글자 힌트: "+initials, a:PARA, ko:true, full:true}
+  ]}
+];
+
+const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NUM = {"3":"three","10":"ten","20":"twenty"};
+const norm = s => s.toLowerCase().replace(/[’‘]/g,"'").replace(/[^a-z0-9' -]/g,' ')
+  .replace(/\bi'm\b/g,'i am').replace(/\bwhat's\b/g,'what is')
+  .split(/\s+/).filter(Boolean).map(w=>NUM[w]||w.replace(/^'+|'+$/g,''));
+
+function compare(target, said){
+  const tw = target.split(/\s+/), t = tw.map(w=>norm(w).join(' ')), s = norm(said);
+  // expand target tokens like "i'm" into two normalized words, keep display word on the first
+  const tt=[], disp=[];
+  t.forEach((n,i)=>n.split(' ').filter(Boolean).forEach((p,j)=>{tt.push(p);disp.push(j?null:tw[i]);}));
+  const n=tt.length, m=s.length, L=Array.from({length:n+1},()=>new Array(m+1).fill(0));
+  for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)L[i][j]=tt[i]===s[j]?L[i+1][j+1]+1:Math.max(L[i+1][j],L[i][j+1]);
+  const hit=new Array(n).fill(false), used=new Array(m).fill(false);
+  let i=0,j=0;
+  while(i<n&&j<m){ if(tt[i]===s[j]){hit[i]=used[j]=true;i++;j++;} else if(L[i+1][j]>=L[i][j+1])i++; else j++; }
+  const words=[];
+  for(let k=0;k<n;k++){ if(disp[k]===null){ if(!hit[k]) words[words.length-1].ok=false; continue; } words.push({w:disp[k],ok:hit[k]}); }
+  const extra=s.filter((_,k)=>!used[k]);
+  const score=n?Math.round(100*hit.filter(Boolean).length/Math.max(n,m*0.9)):0;
+  return {words,extra,score:Math.min(100,score)};
+}
+
+let state = {done:{}};
+try{ state.done = JSON.parse(localStorage.getItem('intro-speak-done')||'{}'); }catch(e){}
+const save = ()=>{ try{localStorage.setItem('intro-speak-done',JSON.stringify(state.done));}catch(e){} };
+
+const ITEMS = [];
+document.getElementById('nav').innerHTML = SECTIONS.map(s=>`<a href="#${s.id}">${esc(s.name)}</a>`).join('');
+document.getElementById('main').innerHTML = SECTIONS.map(sec=>`
+  <section class="band" id="${sec.id}"><div class="wrap">
+    <h2>${esc(sec.name)}</h2><p class="lead">${esc(sec.lead)}</p>
+    ${sec.id==='full'?'<div class="row" style="margin:0 0 14px"><span class="timer" id="timer">0:00</span><button type="button" id="tstart">타이머 시작</button><button type="button" id="tstop">멈춤</button></div>':''}
+    <div class="items">${sec.items.map((it,i)=>{const id=`${sec.id}-${i}`;ITEMS.push({id,...it});return `
+      <div class="item" id="it-${id}" data-id="${id}">
+        <p class="q"><span class="num">${i+1}</span>${esc(it.q).replace(/____/g,'<b>____</b>')}</p>
+        <p class="hint" ${it.full?'hidden':''} data-h>${esc(it.hint)}</p>
+        <textarea id="in-${id}" rows="${it.full?4:2}" placeholder="말하기를 누르고 말하거나, 여기에 타이핑하세요" aria-label="내 답"></textarea>
+        <div class="row">
+          <button type="button" class="mic" data-act="mic" hidden>말하기</button>
+          <button type="button" class="pri" data-act="check">확인</button>
+          ${it.full?'<button type="button" data-act="hint">첫 글자 힌트</button>':''}
+          ${it.listen?'<button type="button" class="spk" data-act="say" hidden>듣기</button>':''}
+          <button type="button" data-act="ans">정답 보기</button>
+        </div>
+        <div class="res" data-res></div>
+        <div class="ans" data-ans>${esc(it.a)}${it.listen&&it.q===it.a?'':''}<button type="button" class="spk" data-act="sayans" hidden style="margin-left:10px;min-height:36px">정답 듣기</button></div>
+      </div>`}).join('')}</div>
+  </div></section>`).join('');
+
+const byId = Object.fromEntries(ITEMS.map(x=>[x.id,x]));
+function progress(){
+  const n=ITEMS.length, d=ITEMS.filter(x=>state.done[x.id]).length;
+  document.getElementById('progbar').style.width=(100*d/n)+'%';
+  document.getElementById('progtxt').textContent=`${d} / ${n} 통과`;
+  ITEMS.forEach(x=>document.getElementById('it-'+x.id).classList.toggle('ok',!!state.done[x.id]));
+}
+function check(id){
+  const it=byId[id], el=document.getElementById('it-'+id), val=document.getElementById('in-'+id).value.trim(), res=el.querySelector('[data-res]');
+  if(!val){ res.innerHTML='<div class="score bad">먼저 말하거나 타이핑해 주세요.</div>'; res.classList.add('show'); return; }
+  const r=compare(it.a,val), good=r.score>=80;
+  res.innerHTML=`<div class="score ${good?'good':'bad'}">${r.score}% 일치 · ${good?'통과':'빠진 단어를 확인하고 다시 말해 보세요'}</div>
+    <div class="words">${r.words.map(w=>`<span class="${w.ok?'h':'m'}">${esc(w.w)}</span>`).join(' ')}</div>
+    ${r.extra.length?`<div class="extra">정답에 없는 말: ${esc(r.extra.join(' '))}</div>`:''}`;
+  res.classList.add('show');
+  if(good){ state.done[id]=true; save(); progress(); }
+  snap();
+}
+
+document.getElementById('hidepara').addEventListener('click',e=>{
+  const p=document.getElementById('para'); p.classList.toggle('blur');
+  e.target.textContent=p.classList.contains('blur')?'원문 보기':'원문 가리기';
+});
+document.getElementById('reset').addEventListener('click',()=>{ state.done={}; save(); progress(); });
+
+let sec=0, tick=null;
+const tEl=document.getElementById('timer');
+const draw=()=>{ tEl.textContent=`${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`; tEl.style.color=sec>40?'var(--miss)':''; };
+document.getElementById('tstart').addEventListener('click',()=>{ clearInterval(tick); sec=0; draw(); tick=setInterval(()=>{sec++;draw();},1000); });
+document.getElementById('tstop').addEventListener('click',()=>{ clearInterval(tick); tick=null; });
+
+// speech
+let tts=null, dict=null, liveBtn=null, liveId=null, base='';
+function speak(text){
+  if(tts){ tts.speak(text,{language:'en',rate:0.9}).catch(()=>{}); return; }
+  if('speechSynthesis' in window){ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(text); u.lang='en-US'; u.rate=0.9; speechSynthesis.speak(u); }
+}
+function showSpk(){ document.querySelectorAll('.spk').forEach(b=>b.hidden=false); }
+if('speechSynthesis' in window) showSpk();
+document.getElementById('playpara').addEventListener('click',()=>speak(PARA));
+
+function micClick(btn,id){
+  if(!dict) return;
+  if(liveId===id){ dict.stop().catch(()=>{}); return; }
+  if(liveId){ dict.stop().catch(()=>{}); }
+  const ta=document.getElementById('in-'+id);
+  base=''; ta.value=''; liveBtn=btn; liveId=id;
+  dict.start().catch(err=>{
+    liveId=null; btn.classList.remove('live'); btn.textContent='말하기';
+    if(err&&err.code==='not_granted'){ document.querySelectorAll('[data-act=mic]').forEach(b=>b.hidden=true); document.getElementById('micnote').style.display='block'; }
+  });
+}
+
+document.getElementById('main').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-act]'); if(!b) return;
+  const id=b.closest('.item').dataset.id, it=byId[id], el=document.getElementById('it-'+id);
+  const a=b.dataset.act;
+  if(a==='check') check(id);
+  else if(a==='ans'){ const x=el.querySelector('[data-ans]'); x.classList.toggle('show'); b.textContent=x.classList.contains('show')?'정답 가리기':'정답 보기'; }
+  else if(a==='hint'){ const h=el.querySelector('[data-h]'); h.hidden=!h.hidden; }
+  else if(a==='say') speak(it.a);
+  else if(a==='sayans') speak(it.a);
+  else if(a==='mic') micClick(b,id);
+});
+
+(async()=>{
+  const c=window.claude; if(!c||!c.use) { document.getElementById('micnote').style.display='block'; return; }
+  c.use('tts').then(t=>{ if(t){ tts=t; showSpk(); } }).catch(()=>{});
+  const d=await c.use('dictation').catch(()=>null);
+  if(!d){ document.getElementById('micnote').style.display='block'; return; }
+  dict=d;
+  document.querySelectorAll('[data-act=mic]').forEach(b=>b.hidden=false);
+  d.onPartial(({text})=>{ if(liveId) document.getElementById('in-'+liveId).value=(base+' '+text).trim(); });
+  d.onFinal(({text})=>{ if(liveId){ base=(base+' '+text).trim(); document.getElementById('in-'+liveId).value=base; } });
+  d.onState(({state:st})=>{
+    if(!liveBtn) return;
+    if(st==='listening'){ liveBtn.classList.add('live'); liveBtn.textContent='멈추기'; }
+    else { liveBtn.classList.remove('live'); liveBtn.textContent='말하기'; const id=liveId; liveId=null; liveBtn=null; if(id&&document.getElementById('in-'+id).value.trim()) check(id); }
+  });
+})();
+
+// keep typed answers across reloads
+function snap(){ return {typed:Object.fromEntries(ITEMS.map(x=>[x.id,document.getElementById('in-'+x.id).value]).filter(p=>p[1]))}; }
+const hot=window.claude?.hot;
+hot?.snapshot?.(snap);
+function start(d){ const t=(d&&d.typed)||{}; for(const k in t){ const ta=document.getElementById('in-'+k); if(ta) ta.value=t[k]; } }
+hot?.ready ? hot.ready(start) : start(hot?.data??{});
+document.getElementById('main').addEventListener('input',()=>hot?.snapshot?.(snap));
+
+// nav highlight
+const links=[...document.querySelectorAll('nav a')];
+const io=new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting) links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+en.target.id)); }),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+progress();
+}
+</script>
+</body>
+</html>

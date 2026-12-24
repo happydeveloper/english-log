@@ -7,6 +7,7 @@
 - [logs/](logs/): 날짜별 학습 기록 (문장, 단어, 어법)
 - [vocabulary.md](vocabulary.md): 지금까지 배운 단어 모음
 - [grammar.md](grammar.md): 지금까지 배운 어법 모음
+- [practice/](practice/): 날짜별 말하기 연습 페이지 (브라우저로 열기)
 
 ## 기록
 
