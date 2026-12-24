@@ -11,3 +11,9 @@
 | a person of + 명사 | "~을 지닌 사람" | a person of good character | [2026-12-16](logs/2026-12-16.md) |
 | every day vs everyday | 띄어 쓰면 부사, 붙이면 형용사 | I learn every day. / everyday life | [2026-12-16](logs/2026-12-16.md) |
 | 하이픈 형용사 | 명사 앞에서 두 단어를 이어 형용사로 | real-world problems | [2026-12-16](logs/2026-12-16.md) |
+| 직업 앞 관사 a/an | 셀 수 있는 직업 앞에 꼭 `a`/`an` | I'm a software engineer. | [2026-12-24](logs/2026-12-24.md) |
+| 축약형 I'm | `I am` → `I'm` (`I'am`은 틀림) | I'm a software engineer. | [2026-12-24](logs/2026-12-24.md) |
+| with + 경력 + -ing | 무슨 일의 경력인지 `-ing`로 덧붙임. experience는 셀 수 없음 | twenty years of experience building projects | [2026-12-24](logs/2026-12-24.md) |
+| enjoy + -ing | `enjoy` 뒤는 `-ing`만. `love`는 `-ing`/`to` 둘 다 | I enjoy programming. | [2026-12-24](logs/2026-12-24.md) |
+| 두 문장을 and로 잇기 | 완전한 두 문장 사이 `and` 앞에 쉼표 | I have a lot of hobbies, and I love ~ | [2026-12-24](logs/2026-12-24.md) |
+| 사람 이름 대문자 | 이름과 `I`는 항상 대문자 | Hi, I'm Duru. | [2026-12-24](logs/2026-12-24.md) |

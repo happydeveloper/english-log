@@ -10,3 +10,10 @@
 | a sense of ~ | 표현 | ~감 (감각, 의식) | a sense of responsibility | [2026-12-16](logs/2026-12-16.md) |
 | real-world | 형용사 | 현실의, 실제의 | real-world problems | [2026-12-16](logs/2026-12-16.md) |
 | apply | 동사 | 적용하다 | apply what I learn | [2026-12-16](logs/2026-12-16.md) |
+| engineer | 명사 | 엔지니어, 기술자 | I'm a software engineer. | [2026-12-24](logs/2026-12-24.md) |
+| experience | 명사 | 경력, 경험 | about twenty years of experience | [2026-12-24](logs/2026-12-24.md) |
+| all kinds of ~ | 표현 | 온갖 종류의 ~ | all kinds of projects | [2026-12-24](logs/2026-12-24.md) |
+| useful | 형용사 | 쓸모 있는, 유용한 | creating useful things | [2026-12-24](logs/2026-12-24.md) |
+| outside of work | 표현 | 일 밖에서, 업무 외에 | Outside of work, I have a lot of hobbies. | [2026-12-24](logs/2026-12-24.md) |
+| hobby | 명사 | 취미 (복수 hobbies) | I have a lot of hobbies. | [2026-12-24](logs/2026-12-24.md) |
+| spend time with ~ | 표현 | ~와 시간을 보내다 | I love spending time with my three dogs. | [2026-12-24](logs/2026-12-24.md) |
