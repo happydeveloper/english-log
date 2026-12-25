@@ -17,3 +17,11 @@
 | outside of work | 표현 | 일 밖에서, 업무 외에 | Outside of work, I have a lot of hobbies. | [2026-12-24](logs/2026-12-24.md) |
 | hobby | 명사 | 취미 (복수 hobbies) | I have a lot of hobbies. | [2026-12-24](logs/2026-12-24.md) |
 | spend time with ~ | 표현 | ~와 시간을 보내다 | I love spending time with my three dogs. | [2026-12-24](logs/2026-12-24.md) |
+| senior | 형용사 | 연차가 높은, 선임의 | a senior software engineer | [2026-12-25](logs/2026-12-25.md) |
+| across | 전치사 | ~에 걸쳐, 두루 | experience across all kinds of projects | [2026-12-25](logs/2026-12-25.md) |
+| build | 동사 | 만들다, 짓다 | building useful things | [2026-12-25](logs/2026-12-25.md) |
+| goal | 명사 | 목표 | My goal in life is to help people. | [2026-12-25](logs/2026-12-25.md) |
+| a hundred | 표현 | 백 (100) | a hundred different hobbies | [2026-12-25](logs/2026-12-25.md) |
+| rich | 형용사 | 풍요로운, 풍성한 | a rich and meaningful life | [2026-12-25](logs/2026-12-25.md) |
+| meaningful | 형용사 | 의미 있는 | a meaningful life | [2026-12-25](logs/2026-12-25.md) |
+| the people around me | 표현 | 내 주변 사람들 | help the people around me | [2026-12-25](logs/2026-12-25.md) |

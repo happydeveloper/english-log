@@ -17,3 +17,9 @@
 | enjoy + -ing | `enjoy` 뒤는 `-ing`만. `love`는 `-ing`/`to` 둘 다 | I enjoy programming. | [2026-12-24](logs/2026-12-24.md) |
 | 두 문장을 and로 잇기 | 완전한 두 문장 사이 `and` 앞에 쉼표 | I have a lot of hobbies, and I love ~ | [2026-12-24](logs/2026-12-24.md) |
 | 사람 이름 대문자 | 이름과 `I`는 항상 대문자 | Hi, I'm Duru. | [2026-12-24](logs/2026-12-24.md) |
+| My goal is to + 동사원형 | 여러 개를 늘어놓을 때 `to`는 처음에 한 번 | My goal in life is to try ..., have ..., and help ... | [2026-12-25](logs/2026-12-25.md) |
+| 셋 이상 늘어놓기 | `A, B, C, and D`, 각 항목의 형태를 맞춤 | try, have, build, and help | [2026-12-25](logs/2026-12-25.md) |
+| 이름 덧붙이기 (동격) | 명사 뒤에 쉼표로 이름을 넣고 쉼표로 닫음 | my three dogs, Vicker, Kirby, and Sooni, and ... | [2026-12-25](logs/2026-12-25.md) |
+| a hundred | `hundred`에는 `s`를 붙이지 않음 | a hundred different hobbies | [2026-12-25](logs/2026-12-25.md) |
+| different + 복수 명사 | "서로 다른 여러 가지". 하나하나의 경험은 `experiences` | many different experiences | [2026-12-25](logs/2026-12-25.md) |
+| 형용사 두 개를 and로 | 관사는 맨 앞에 한 번 | a rich and meaningful life | [2026-12-25](logs/2026-12-25.md) |
